@@ -1,16 +1,27 @@
 # Veritas Identity Protocol (VIP)
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Working%20Draft%20v0.9-orange.svg)]()
+[![DID 
+Method](https://img.shields.io/badge/DID-did%3Avip-blueviolet.svg)]()
+[![GitHub 
+Repo](https://img.shields.io/badge/GitHub-Veritas--Identity--Protocol-blue?logo=github)](https://github.com/scotteberhardt24-a11y/Veritas-Identity-Protocol)
+
+**One Badge. Any Job. Everywhere.**
+
 **Version**: 0.9 Working Draft  
 **Date**: August 2026  
 **Status**: Open Standard Candidate
 
 ## Overview
 
-The Veritas Identity Protocol (VIP) is an open protocol for **lifetime, soulbound, truth-only professional identity**.
+The Veritas Identity Protocol (VIP) is an open protocol for **lifetime, 
+soulbound, truth-only professional identity**.
 
-It provides a portable, privacy-preserving, blockchain-anchored Trust Passport that follows a worker across any platform. The goal is to become infrastructure-grade professional identity — the equivalent of HTTPS for security or DIDs for decentralized identity.
-
-**Tagline**: One Badge. Any Job. Everywhere.
+It provides a portable, privacy-preserving, blockchain-anchored Trust 
+Passport that follows a worker across any platform. The goal is to become 
+infrastructure-grade professional identity — the equivalent of HTTPS for 
+security or DIDs for decentralized identity.
 
 ## Core Principles
 
@@ -25,52 +36,3 @@ It provides a portable, privacy-preserving, blockchain-anchored Trust Passport t
 
 ## Package Contents
 
-```
-veritas-identity-protocol/
-├── README.md                          ← You are here
-├── LICENSE
-├── specs/
-│   ├── vip-core.md                    ← Core Protocol Specification
-│   ├── did-vip-method.md              ← did:vip Method Specification
-│   ├── passport-interface.md          ← Soulbound Passport Interface
-│   ├── uniqueness-policy.md           ← Uniqueness & Nullifier Policy
-│   ├── truscore-principles.md         ← TruScore Calculation Principles
-│   ├── recovery.md                    ← Recovery Specification
-│   ├── security-considerations.md     ← Security Considerations
-│   ├── implementation-roadmap.md      ← Implementation Roadmap
-│   └── pop-matrix.md                  ← Weighted PoP Provider Matrix
-├── schemas/
-│   ├── work-history-credential.json
-│   ├── skill-badge-credential.json
-│   └── truscore-snapshot.json
-├── contracts/
-│   └── IVIPPassport.sol               ← Interface draft
-└── diagrams/                          ← (placeholder for architecture diagrams)
-```
-
-## Quick Start for Implementers
-
-1. Read `specs/vip-core.md`
-2. Review `specs/did-vip-method.md` and `specs/passport-interface.md`
-3. Implement uniqueness according to `specs/uniqueness-policy.md`
-4. Use the credential schemas in `/schemas`
-5. Follow the roadmap in `specs/implementation-roadmap.md`
-
-## Standardization Path
-
-- Register `did:vip` in the W3C DID Methods registry
-- Contribute to W3C DID and Verifiable Credentials Working Groups
-- Propose a professional soulbound identity ERC
-- Establish Veritas Foundation to steward the open standard
-
-## License
-
-See LICENSE file. Specification documents are intended for open implementation.
-
-## Contact / Contribution
-
-This is a working draft produced for the Veritas Network project (veritas-truscore.com).
-
----
-
-**One Badge. Any Job. Everywhere.**
