@@ -1,69 +1,87 @@
 # Veritas Identity Protocol (VIP)
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Working%20Draft%20v0.9-orange.svg)]()
-[![DID 
-Method](https://img.shields.io/badge/DID-did%3Avip-blueviolet.svg)]()
-[![GitHub](https://img.shields.io/badge/GitHub-Veritas--Identity--Protocol-blue?logo=github)](https://github.com/scotteberhardt24-a11y/Veritas-Identity-Protocol)
-
-**One Badge. Any Job. Everywhere.**
-
-> An open protocol for lifetime, soulbound, truth-only professional 
-identity.
-
-**Version:** 0.9 Working Draft  
-**Date:** August 2026  
-**Status:** Open Standard Candidate
-
----
+**Version**: 0.9 Working Draft  
+**Date**: August 2026  
+**Status**: Open Standard Candidate
 
 ## Overview
 
-The **Veritas Identity Protocol (VIP)** defines a portable, 
-privacy-preserving Trust Passport that follows a worker across any 
-platform.
+The Veritas Identity Protocol (VIP) is an open protocol for **lifetime, soulbound, truth-only professional identity**.
 
-It is designed to become infrastructure-grade professional identity — the 
-equivalent of HTTPS for security or DIDs for decentralized identity.
+It provides a portable, privacy-preserving, blockchain-anchored Trust Passport that follows a worker across any platform. The goal is to become infrastructure-grade professional identity — the equivalent of HTTPS for security or DIDs for decentralized identity.
 
-Key properties:
-- **One human → one passport for life**
-- **Append-only history** (negative events are permanent)
-- **Truth-only** (only dual-attested real acts increase trust)
-- **Selective disclosure** by default
-- **Worker-owned** via cryptographic control + soulbound token
+## Live Deployments
 
----
+### Polygon Amoy (Testnet)
+- **Contract**: VeritasTrustPassport
+- **Status**: Pending deploy (address will be published here)
+- **Details**: See [docs/DEPLOYMENTS.md](docs/DEPLOYMENTS.md)
+
+The first live implementation uses `VeritasTrustPassport` on Polygon Amoy.  
+The minimal `IVIPPassport` interface remains the long-term protocol 
+target.
+
+**Tagline**: One Badge. Any Job. Everywhere.
 
 ## Core Principles
 
-1. One human can hold only one primary VIP Passport for life
-2. History is append-only — negative events cannot be erased
-3. Only dual-attested or oracle-verified acts may increase trust
+1. One human → one primary passport for life
+2. History is append-only (negative events are permanent)
+3. Only dual-attested or oracle-verified real acts increase trust
 4. Time and continuous consistency are first-class inputs
-5. Privacy by default through selective disclosure
-6. The worker owns their identity and reputation data
-7. The protocol is an open standard first; commercial applications second
-8. Cryptographic agility and post-quantum readiness are required
+5. Privacy by default via selective disclosure
+6. Worker owns the identity via cryptographic control + soulbound token
+7. Open standard first; commercial application layer second
+8. Cryptographic agility and post-quantum readiness required
+
+## Package Contents
+
+```
+veritas-identity-protocol/
+├── README.md                          ← You are here
+├── LICENSE
+├── specs/
+│   ├── vip-core.md                    ← Core Protocol Specification
+│   ├── did-vip-method.md              ← did:vip Method Specification
+│   ├── passport-interface.md          ← Soulbound Passport Interface
+│   ├── uniqueness-policy.md           ← Uniqueness & Nullifier Policy
+│   ├── truscore-principles.md         ← TruScore Calculation Principles
+│   ├── recovery.md                    ← Recovery Specification
+│   ├── security-considerations.md     ← Security Considerations
+│   ├── implementation-roadmap.md      ← Implementation Roadmap
+│   └── pop-matrix.md                  ← Weighted PoP Provider Matrix
+├── schemas/
+│   ├── work-history-credential.json
+│   ├── skill-badge-credential.json
+│   └── truscore-snapshot.json
+├── contracts/
+│   └── IVIPPassport.sol               ← Interface draft
+└── diagrams/                          ← (placeholder for architecture diagrams)
+```
+
+## Quick Start for Implementers
+
+1. Read `specs/vip-core.md`
+2. Review `specs/did-vip-method.md` and `specs/passport-interface.md`
+3. Implement uniqueness according to `specs/uniqueness-policy.md`
+4. Use the credential schemas in `/schemas`
+5. Follow the roadmap in `specs/implementation-roadmap.md`
+
+## Standardization Path
+
+- Register `did:vip` in the W3C DID Methods registry
+- Contribute to W3C DID and Verifiable Credentials Working Groups
+- Propose a professional soulbound identity ERC
+- Establish Veritas Foundation to steward the open standard
+
+## License
+
+See LICENSE file. Specification documents are intended for open implementation.
+
+## Contact / Contribution
+
+This is a working draft produced for the Veritas Network project (veritas-truscore.com).
 
 ---
 
-## Repository Structure
-
-```text
-├── specs/                          # Protocol specifications
-│   ├── vip-core.md                 # Core normative specification
-│   ├── did-vip-method.md           # did:vip method definition
-│   ├── passport-interface.md       # Soulbound passport interface
-│   ├── uniqueness-policy.md        # One-human enforcement rules
-│   ├── truscore-principles.md      # How TruScore is calculated
-│   ├── recovery.md                 # Recovery specification
-│   ├── security-considerations.md  # Threat model summary
-│   ├── implementation-roadmap.md   # Phased implementation plan
-│   └── pop-matrix.md               # Weighted Proof-of-Personhood 
-matrix
-├── schemas/                        # Example Verifiable Credentials
-├── contracts/                      # Solidity interface 
-(IVIPPassport.sol)
-├── docs/                           # One-page summary & instructions
-└── LICENSE                         # Apache 2.0
+**One Badge. Any Job. Everywhere.**
