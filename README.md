@@ -41,6 +41,7 @@ veritas-identity-protocol/
 ├── README.md                          ← You are here
 ├── LICENSE
 ├── specs/
+│  ├── truscore-algorithm-v1.md   ← TruScore formula v1
 │   ├── vip-core.md                    ← Core Protocol Specification
 │   ├── did-vip-method.md              ← did:vip Method Specification
 │   ├── passport-interface.md          ← Soulbound Passport Interface
