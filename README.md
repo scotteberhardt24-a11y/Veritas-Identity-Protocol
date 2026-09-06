@@ -11,12 +11,12 @@ The Veritas Identity Protocol (VIP) is an open protocol for **lifetime, soulboun
 It provides a portable, privacy-preserving, blockchain-anchored Trust Passport that follows a worker across any platform. The goal is to become infrastructure-grade professional identity — the equivalent of HTTPS for security or DIDs for decentralized identity.
 
 ## Live Deployments
-
 ### Polygon Amoy (Testnet)
-- **Contract**: VeritasTrustPassport
-- **Status**: Pending deploy (address will be published here)
-- **Details**: See [docs/DEPLOYMENTS.md](docs/DEPLOYMENTS.md)
-
+- **Status**: Live (source verified)
+- **Contract**: `0xA72B7F1492A2d8FF20d5886f6AD19267afa9b5DB`
+- **Explorer**: 
+https://amoy.polygonscan.com/address/0xA72B7F1492A2d8FF20d5886f6AD19267afa9b5DB#code
+- **Mints**: 2+ test passports on-chain
 The first live implementation uses `VeritasTrustPassport` on Polygon Amoy.  
 The minimal `IVIPPassport` interface remains the long-term protocol 
 target.
